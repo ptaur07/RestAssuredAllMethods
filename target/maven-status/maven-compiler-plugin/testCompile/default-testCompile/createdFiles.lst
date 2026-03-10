@@ -1,0 +1,8 @@
+tests\CreateOuterdata.class
+tests\POJO.class
+tests\AllRequest.class
+tests\deleteRequest.class
+tests\GetRequest.class
+tests\PutRequest.class
+tests\PostRequest.class
+tests\Payload_Pojo.class

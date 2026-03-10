@@ -1,0 +1,5 @@
+cd C:\Users\Dell\eclipse-workspace\RestAssuredAllMethods
+mvn clean
+mvn compile
+mvn test
+mvn install
